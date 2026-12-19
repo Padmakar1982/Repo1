@@ -1,0 +1,29 @@
+# models
+models/
+*.pkl
+*.joblib
+
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment
+.env
+.env.*
+venv/
+.venv/
+.venv313/
+
+# Runtime logs
+logs/predictions.jsonl
+
+# Vector database
+chroma_store/
+
+# OS files
+.DS_Store
+Thumbs.db
+

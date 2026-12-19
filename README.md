@@ -23,8 +23,7 @@ A reproducible food-delivery analytics and ML platform covering data quality, ET
 
 ## Installation and reproduction
 
-For Capstone Project using Python 3.13.9, the follwoing setup sequence is followed:
-
+The Capstone Project is configured to run in a Python 3.13.9 environment. The following steps describe the environment setup, dependency installation, project execution, and verification process:
 Environment setup → Dependency installation → Data generation → Parts A–D → Part E verification → FastAPI server → API tests.
 Use Python with the dependencies in `requirements.txt`. Run from the repository root. The generator uses seed **2026**; modelling scripts use seed **42**.
 
